@@ -1,0 +1,627 @@
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    width: 100%;
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 55px 8%;
+
+    box-sizing: border-box;
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 15% 30%,
+            rgba(255, 255, 255, 0.20),
+            transparent 35%
+        ),
+        linear-gradient(
+            110deg,
+            #8dd3f7 0%,
+            #9edcf8 30%,
+            #b9e5fa 55%,
+            #d7f0fc 75%,
+            #55aaf0 100%
+        );
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 700px;
+    height: 700px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.25);
+
+    top: -250px;
+    left: -220px;
+
+    filter: blur(40px);
+
+    animation: moveLeft 12s infinite alternate ease-in-out;
+
+    pointer-events: none;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    border-radius: 50%;
+
+    background: rgba(0, 119, 255, 0.12);
+
+    bottom: -150px;
+    right: -120px;
+
+    filter: blur(40px);
+
+    animation: moveRight 10s infinite alternate ease-in-out;
+
+    pointer-events: none;
+}
+
+/* =========================================
+   LEFT SIDE
+========================================= */
+
+.hero-left {
+    flex: 1;
+
+    max-width: 600px;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+/* =========================================
+   TAGLINE
+========================================= */
+
+.tagline {
+    display: inline-block;
+
+    padding: 12px 24px;
+
+    background: rgba(13, 110, 253, 0.10);
+
+    color: #0b57d0;
+
+    border: 1px solid rgba(13, 110, 253, 0.08);
+
+    border-radius: 30px;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.2px;
+
+    margin-bottom: 20px;
+
+    transition: all 0.3s ease;
+}
+
+.tagline:hover {
+    transform: translateY(-3px);
+
+    background: rgba(13, 110, 253, 0.15);
+
+    box-shadow: 0 8px 20px rgba(13, 110, 253, 0.10);
+}
+
+/* =========================================
+   MAIN HEADING
+========================================= */
+
+.hero-left h1 {
+    color: #17458f;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 64px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    margin: 30px 0 25px;
+
+    letter-spacing: -1.5px;
+
+    text-shadow:
+        0 4px 12px rgba(23, 69, 143, 0.08);
+
+    animation: headingAppear 1s ease forwards;
+}
+
+/* =========================================
+   ORANGE HIGHLIGHT
+========================================= */
+
+.hero-left h1 span {
+    color: #ffb000;
+
+    font-weight: 800;
+
+    position: relative;
+
+    display: inline-block;
+}
+
+/* Small animated underline */
+
+.hero-left h1 span::after {
+    content: "";
+
+    position: absolute;
+
+    left: 5%;
+
+    bottom: -5px;
+
+    width: 90%;
+
+    height: 4px;
+
+    background: #ffd54f;
+
+    border-radius: 10px;
+
+    transform: scaleX(0);
+
+    transform-origin: center;
+
+    animation: underlineAppear 1s ease 0.7s forwards;
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.hero-left p {
+    color: #506580;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 400;
+
+    line-height: 1.8;
+
+    max-width: 570px;
+
+    margin: 0 0 30px;
+
+    animation: paragraphAppear 1s ease 0.3s both;
+}
+
+/* =========================================
+   BUTTON CONTAINER
+========================================= */
+
+.hero-buttons {
+    display: flex;
+
+    gap: 20px;
+
+    align-items: center;
+
+    animation: buttonsAppear 1s ease 0.5s both;
+}
+
+/* =========================================
+   BOOK TICKET BUTTON
+========================================= */
+
+.primary-btn {
+    padding: 15px 35px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #ffb300;
+
+    color: #111;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(255, 160, 0, 0.22);
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+
+    background: #ffa000;
+
+    box-shadow:
+        0 12px 28px rgba(255, 160, 0, 0.32);
+}
+
+/* =========================================
+   EXPLORE ROUTES BUTTON
+========================================= */
+
+.secondary-btn {
+    padding: 14px 35px;
+
+    border-radius: 50px;
+
+    border: 2px solid #1565c0;
+
+    background: rgba(255, 255, 255, 0.9);
+
+    color: #1565c0;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 17px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+    background: #1565c0;
+
+    color: white;
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 25px rgba(21, 101, 192, 0.25);
+}
+
+/* =========================================
+   RIGHT SIDE
+========================================= */
+
+.hero-right {
+    flex: 1;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+/* =========================================
+   BACKGROUND CIRCLE
+========================================= */
+
+.circle {
+    position: absolute;
+
+    width: 500px;
+
+    height: 500px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.35),
+            rgba(255, 255, 255, 0.18),
+            transparent 70%
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.08);
+
+    z-index: 1;
+
+    animation: circlePulse 5s ease-in-out infinite;
+}
+
+/* =========================================
+   BUS IMAGE
+========================================= */
+
+.hero-right img {
+    width: 430px;
+
+    height: 430px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border: 6px solid #ffffff;
+
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.22);
+
+    position: relative;
+
+    z-index: 2;
+
+    animation: floatBus 4s ease-in-out infinite;
+}
+
+/* =========================================
+   BUS FLOATING
+========================================= */
+
+@keyframes floatBus {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* =========================================
+   BACKGROUND ANIMATIONS
+========================================= */
+
+@keyframes moveLeft {
+
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(60px);
+    }
+}
+
+@keyframes moveRight {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-60px);
+    }
+}
+
+/* =========================================
+   CIRCLE ANIMATION
+========================================= */
+
+@keyframes circlePulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* =========================================
+   TEXT ANIMATIONS
+========================================= */
+
+@keyframes headingAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+@keyframes paragraphAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+@keyframes buttonsAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+@keyframes underlineAppear {
+
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 992px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 50px 20px;
+
+        min-height: auto;
+    }
+
+    .hero-left {
+        margin-bottom: 50px;
+
+        max-width: 700px;
+    }
+
+    .hero-left h1 {
+        font-size: 46px;
+
+        line-height: 1.15;
+    }
+
+    .hero-left p {
+        margin-left: auto;
+
+        margin-right: auto;
+
+        margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .circle {
+        width: 420px;
+
+        height: 420px;
+    }
+
+    .hero-right img {
+        width: 340px;
+
+        height: 340px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .tagline {
+        font-size: 14px;
+
+        padding: 10px 18px;
+    }
+
+    .hero-left h1 {
+        font-size: 34px;
+
+        line-height: 1.2;
+
+        letter-spacing: 0;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 15px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 220px;
+
+        box-sizing: border-box;
+    }
+
+    .circle {
+        width: 280px;
+
+        height: 280px;
+    }
+
+    .hero-right img {
+        width: 230px;
+
+        height: 230px;
+    }
+}

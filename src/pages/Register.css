@@ -1,0 +1,657 @@
+/* =========================================
+   REGISTER PAGE
+========================================= */
+
+.register-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d9efff 0%,
+            #a9dcfa 45%,
+            #55aaf0 100%
+        );
+
+    font-family: "Poppins", sans-serif;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   LEFT SECTION
+========================================= */
+
+.register-left {
+    width: 45%;
+
+    min-height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 50px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.register-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #0d3b8e;
+
+    font-size: 28px;
+
+    font-weight: 800;
+
+    margin-bottom: 30px;
+
+    z-index: 2;
+}
+
+.register-brand svg {
+    color: #ffb000;
+
+    font-size: 34px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.register-left h1 {
+    color: #17458f;
+
+    font-size: 52px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    margin: 0 0 20px;
+
+    z-index: 2;
+}
+
+.register-left h1 span {
+    color: #ffb000;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.register-left p {
+    max-width: 480px;
+
+    color: #42627d;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin: 0;
+
+    z-index: 2;
+}
+
+
+/* =========================================
+   DECORATIVE CIRCLES
+========================================= */
+
+.register-decoration {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+}
+
+.register-circle {
+    position: absolute;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.20);
+
+    border: 1px solid rgba(255, 255, 255, 0.30);
+}
+
+.circle-one {
+    width: 350px;
+
+    height: 350px;
+
+    top: -130px;
+
+    left: -120px;
+
+    animation: registerFloatOne 8s ease-in-out infinite alternate;
+}
+
+.circle-two {
+    width: 240px;
+
+    height: 240px;
+
+    bottom: -80px;
+
+    right: -60px;
+
+    animation: registerFloatTwo 7s ease-in-out infinite alternate;
+}
+
+.circle-three {
+    width: 90px;
+
+    height: 90px;
+
+    top: 25%;
+
+    right: 12%;
+
+    background: rgba(255, 176, 0, 0.15);
+
+    animation: registerFloatThree 5s ease-in-out infinite alternate;
+}
+
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.register-right {
+    width: 55%;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 35px 50px;
+
+    background: rgba(255, 255, 255, 0.32);
+
+    backdrop-filter: blur(10px);
+}
+
+
+/* =========================================
+   REGISTER CARD
+========================================= */
+
+.register-card {
+    width: 100%;
+
+    max-width: 620px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    padding: 35px 42px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 25px 60px rgba(13, 59, 142, 0.18);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+    animation: registerCardAppear 0.8s ease forwards;
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.register-icon {
+    width: 58px;
+
+    height: 58px;
+
+    margin: 0 auto 12px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 17px;
+
+    background: #0d3b8e;
+
+    color: #ffd54f;
+
+    font-size: 25px;
+
+    box-shadow:
+        0 8px 20px rgba(13, 59, 142, 0.20);
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.register-card h2 {
+    text-align: center;
+
+    color: #17458f;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+    margin: 0;
+}
+
+.register-subtitle {
+    text-align: center;
+
+    color: #718096;
+
+    font-size: 13px;
+
+    margin: 6px 0 22px;
+}
+
+
+/* =========================================
+   INPUT GROUP
+========================================= */
+
+.register-input-group {
+    flex: 1;
+
+    margin-bottom: 15px;
+}
+
+.register-input-group label {
+    display: block;
+
+    color: #23415e;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    margin-bottom: 6px;
+}
+
+
+/* =========================================
+   TWO COLUMN ROW
+========================================= */
+
+.register-row {
+    display: flex;
+
+    gap: 15px;
+
+    width: 100%;
+}
+
+
+/* =========================================
+   INPUT BOX
+========================================= */
+
+.register-input-box {
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 13px;
+
+    background: #f7fbff;
+
+    border: 1.5px solid #c9e5f7;
+
+    border-radius: 11px;
+
+    transition: all 0.3s ease;
+}
+
+.register-input-box:focus-within {
+    border-color: #1565c0;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 4px rgba(21, 101, 192, 0.08);
+}
+
+.register-input-box > svg {
+    color: #1565c0;
+
+    font-size: 15px;
+
+    flex-shrink: 0;
+}
+
+.register-input-box input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #23415e;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 13px;
+}
+
+.register-input-box input::placeholder {
+    color: #9aaec0;
+}
+
+
+/* =========================================
+   PASSWORD TOGGLE
+========================================= */
+
+.register-password-toggle {
+    border: none;
+
+    background: transparent;
+
+    color: #7b91a5;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 4px;
+
+    font-size: 15px;
+}
+
+.register-password-toggle:hover {
+    color: #1565c0;
+}
+
+
+/* =========================================
+   TERMS
+========================================= */
+
+.register-terms {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #66798c;
+
+    font-size: 12px;
+
+    margin: 3px 0 18px;
+
+    cursor: pointer;
+}
+
+.register-terms input {
+    accent-color: #1565c0;
+
+    cursor: pointer;
+}
+
+.register-terms a {
+    color: #1565c0;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    margin-left: 4px;
+}
+
+.register-terms a:hover {
+    color: #ffb000;
+}
+
+
+/* =========================================
+   REGISTER BUTTON
+========================================= */
+
+.register-submit {
+    width: 100%;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1565c0,
+            #0d3b8e
+        );
+
+    color: white;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow:
+        0 8px 20px rgba(13, 59, 142, 0.20);
+}
+
+.register-submit:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 12px 28px rgba(13, 59, 142, 0.30);
+}
+
+
+/* =========================================
+   LOGIN TEXT
+========================================= */
+
+.login-text {
+    text-align: center;
+
+    margin-top: 18px;
+
+    color: #718096;
+
+    font-size: 13px;
+}
+
+.login-text a {
+    color: #ff9f00;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    margin-left: 5px;
+}
+
+.login-text a:hover {
+    color: #1565c0;
+}
+
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes registerCardAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+@keyframes registerFloatOne {
+
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(30px, 25px);
+    }
+}
+
+@keyframes registerFloatTwo {
+
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(-25px, -20px);
+    }
+}
+
+@keyframes registerFloatThree {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-20px);
+    }
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .register-page {
+        flex-direction: column;
+    }
+
+    .register-left,
+    .register-right {
+        width: 100%;
+
+        min-height: auto;
+    }
+
+    .register-left {
+        padding: 50px 25px;
+    }
+
+    .register-left h1 {
+        font-size: 45px;
+    }
+
+    .register-right {
+        padding: 35px 20px 50px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .register-left {
+        padding: 40px 20px;
+    }
+
+    .register-brand {
+        font-size: 24px;
+    }
+
+    .register-left h1 {
+        font-size: 36px;
+    }
+
+    .register-left p {
+        font-size: 14px;
+    }
+
+    .register-card {
+        padding: 28px 20px;
+
+        border-radius: 20px;
+    }
+
+    .register-card h2 {
+        font-size: 26px;
+    }
+
+    .register-row {
+        flex-direction: column;
+
+        gap: 0;
+    }
+
+    .register-input-group {
+        margin-bottom: 15px;
+    }
+
+    .register-terms {
+        align-items: flex-start;
+    }
+}

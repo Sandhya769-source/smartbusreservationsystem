@@ -1,0 +1,364 @@
+/* =========================================
+   BUSES PAGE
+========================================= */
+
+.buses-page {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eefcff,
+            #f8fffc
+        );
+
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.buses-header {
+    text-align: center;
+
+    padding: 75px 20px 60px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(255, 255, 255, 0.95),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #dff7fc,
+            #c8edf3
+        );
+}
+
+
+.buses-tag {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    background: rgba(35, 125, 158, 0.12);
+
+    color: #237d9e;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 18px;
+}
+
+
+.buses-header h1 {
+    margin: 0;
+
+    color: #123b55;
+
+    font-size: 52px;
+
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+
+.buses-header h1 span {
+    color: #15966b;
+}
+
+
+.buses-header p {
+    max-width: 680px;
+
+    margin: 20px auto 0;
+
+    color: #587580;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   BUS TYPES SECTION
+========================================= */
+
+.bus-types {
+    padding: 70px 7%;
+}
+
+
+.bus-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 28px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.bus-card {
+    position: relative;
+
+    padding: 32px;
+
+    background: white;
+
+    border-radius: 24px;
+
+    border: 1px solid #dceff2;
+
+    box-shadow:
+        0 12px 35px rgba(
+            18,
+            59,
+            85,
+            0.08
+        );
+
+    overflow: hidden;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.bus-card::before {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+
+    height: 150px;
+
+    border-radius: 50%;
+
+    background: #e4f8f1;
+
+    top: -80px;
+
+    right: -70px;
+
+    transition: 0.4s;
+}
+
+
+.bus-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow:
+        0 22px 45px rgba(
+            18,
+            59,
+            85,
+            0.15
+        );
+}
+
+
+.bus-card:hover::before {
+    transform: scale(1.4);
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.bus-card-icon {
+    position: relative;
+
+    width: 68px;
+
+    height: 68px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 20px;
+
+    background: #e4f8f1;
+
+    color: #15966b;
+
+    font-size: 29px;
+
+    margin-bottom: 22px;
+
+    z-index: 1;
+
+    transition: 0.3s;
+}
+
+
+.bus-card:hover .bus-card-icon {
+    transform: rotate(-5deg) scale(1.08);
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.bus-card h2 {
+    position: relative;
+
+    color: #123b55;
+
+    font-size: 21px;
+
+    margin: 0 0 12px;
+
+    font-weight: 700;
+
+    z-index: 1;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.bus-card p {
+    position: relative;
+
+    color: #66808a;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    margin: 0 0 18px;
+
+    z-index: 1;
+}
+
+
+/* =========================================
+   CAPACITY
+========================================= */
+
+.bus-capacity {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    border-radius: 20px;
+
+    background: #edf9f5;
+
+    color: #15966b;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.bus-explore-btn {
+    width: 100%;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 30px;
+
+    background: #237d9e;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.bus-explore-btn:hover {
+    background: #15966b;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .bus-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .buses-header {
+        padding: 55px 20px 45px;
+    }
+
+
+    .buses-header h1 {
+        font-size: 36px;
+    }
+
+
+    .buses-header p {
+        font-size: 15px;
+    }
+
+
+    .bus-types {
+        padding: 45px 20px;
+    }
+
+
+    .bus-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

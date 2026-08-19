@@ -1,0 +1,688 @@
+/* =========================================================
+   BUS SERVICES PAGE
+========================================================= */
+
+.bus-services-page {
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(90, 190, 220, 0.22),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(28, 155, 115, 0.18),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #f5fcff 0%,
+            #e8f8fb 45%,
+            #f4fff9 100%
+        );
+
+    position: relative;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.services-header {
+    text-align: center;
+
+    padding: 75px 20px 55px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* Small tagline */
+
+.services-tagline {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    border-radius: 50px;
+
+    background: rgba(35, 125, 158, 0.10);
+
+    border: 1px solid rgba(35, 125, 158, 0.20);
+
+    color: #237d9e;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    margin-bottom: 18px;
+
+    animation: fadeDown 0.8s ease;
+}
+
+
+/* Main heading */
+
+.services-header h1 {
+    margin: 0;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 52px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    letter-spacing: -1.5px;
+
+    color: #102a43;
+
+    animation: fadeUp 0.8s ease;
+}
+
+
+/* Green heading word */
+
+.services-header h1 span {
+    color: #15966b;
+
+    position: relative;
+}
+
+
+/* Decorative underline */
+
+.services-header h1 span::after {
+    content: "";
+
+    position: absolute;
+
+    width: 70%;
+
+    height: 4px;
+
+    border-radius: 10px;
+
+    background: #6bc9e8;
+
+    left: 15%;
+
+    bottom: -8px;
+
+    animation: lineGrow 1s ease;
+}
+
+
+/* Description */
+
+.services-header p {
+    margin: 25px auto 0;
+
+    max-width: 650px;
+
+    color: #526b7a;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    font-weight: 400;
+
+    animation: fadeUp 1s ease;
+}
+
+
+/* =========================================================
+   SERVICES SECTION
+========================================================= */
+
+.services-section {
+    width: 100%;
+
+    padding: 10px 7% 80px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.services-container {
+    max-width: 1250px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 28px;
+}
+
+
+/* =========================================================
+   SERVICE CARD
+========================================================= */
+
+.service-card {
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid rgba(35, 125, 158, 0.12);
+
+    border-radius: 25px;
+
+    padding: 35px 30px;
+
+    text-align: center;
+
+    min-height: 330px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow:
+        0 12px 35px rgba(31, 85, 105, 0.08);
+
+    backdrop-filter: blur(10px);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+
+    overflow: hidden;
+
+    animation: cardAppear 0.7s ease both;
+}
+
+
+/* Different animation delay for cards */
+
+.service-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.service-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.service-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.service-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.service-card:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.service-card:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+
+/* Top color line */
+
+.service-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        #237d9e,
+        #15966b,
+        #6bc9e8
+    );
+
+    transform: scaleX(0);
+
+    transform-origin: left;
+
+    transition: transform 0.4s ease;
+}
+
+
+/* Background glow */
+
+.service-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+    height: 150px;
+
+    border-radius: 50%;
+
+    background: rgba(107, 201, 232, 0.08);
+
+    top: -60px;
+    right: -60px;
+
+    transition: 0.5s ease;
+}
+
+
+/* Hover */
+
+.service-card:hover {
+    transform: translateY(-10px);
+
+    border-color: rgba(35, 125, 158, 0.28);
+
+    box-shadow:
+        0 22px 50px rgba(31, 85, 105, 0.16);
+}
+
+
+.service-card:hover::before {
+    transform: scaleX(1);
+}
+
+
+.service-card:hover::after {
+    transform: scale(1.7);
+}
+
+
+/* =========================================================
+   SERVICE ICON
+========================================================= */
+
+.service-icon {
+    width: 78px;
+
+    height: 78px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(35, 125, 158, 0.12),
+            rgba(21, 150, 107, 0.10)
+        );
+
+    color: #237d9e;
+
+    font-size: 31px;
+
+    box-shadow:
+        0 8px 20px rgba(35, 125, 158, 0.10);
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.service-card:hover .service-icon {
+    transform:
+        translateY(-5px)
+        rotate(-5deg);
+
+    background:
+        linear-gradient(
+            135deg,
+            #237d9e,
+            #15966b
+        );
+
+    color: white;
+}
+
+
+/* =========================================================
+   CARD TITLE
+========================================================= */
+
+.service-card h2 {
+    margin: 0 0 12px;
+
+    color: #102a43;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 22px;
+
+    font-weight: 700;
+
+    position: relative;
+
+    z-index: 2;
+
+    transition: color 0.3s ease;
+}
+
+
+.service-card:hover h2 {
+    color: #15966b;
+}
+
+
+/* =========================================================
+   CARD DESCRIPTION
+========================================================= */
+
+.service-card p {
+    margin: 0 auto 25px;
+
+    max-width: 310px;
+
+    color: #647b88;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   VIEW BUSES BUTTON
+========================================================= */
+
+.service-btn {
+    border: none;
+
+    padding: 11px 27px;
+
+    border-radius: 50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #237d9e,
+            #15966b
+        );
+
+    color: white;
+
+    font-family: "Montserrat", sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.2px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 18px rgba(35, 125, 158, 0.20);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+.service-btn:hover {
+    transform:
+        translateY(-3px)
+        scale(1.03);
+
+    box-shadow:
+        0 12px 25px rgba(35, 125, 158, 0.28);
+}
+
+
+.service-btn:active {
+    transform: scale(0.97);
+}
+
+
+/* =========================================================
+   ANIMATIONS
+========================================================= */
+
+@keyframes fadeDown {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+@keyframes lineGrow {
+
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 70%;
+    }
+
+}
+
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .services-header {
+        padding: 60px 20px 45px;
+    }
+
+
+    .services-header h1 {
+        font-size: 44px;
+    }
+
+
+    .services-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 22px;
+    }
+
+
+    .services-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .services-header {
+        padding: 45px 18px 35px;
+    }
+
+
+    .services-tagline {
+        font-size: 12px;
+
+        padding: 8px 16px;
+    }
+
+
+    .services-header h1 {
+        font-size: 34px;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    .services-header p {
+        font-size: 15px;
+
+        line-height: 1.7;
+    }
+
+
+    .services-header p br {
+        display: none;
+    }
+
+
+    .services-section {
+        padding:
+            10px 20px 55px;
+    }
+
+
+    .services-container {
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+    }
+
+
+    .service-card {
+        min-height: 300px;
+
+        padding: 30px 22px;
+
+        border-radius: 22px;
+    }
+
+
+    .service-icon {
+        width: 70px;
+
+        height: 70px;
+
+        font-size: 27px;
+    }
+
+
+    .service-card h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+
+    .services-header h1 {
+        font-size: 30px;
+    }
+
+
+    .service-card {
+        min-height: 285px;
+    }
+
+
+    .service-btn {
+        padding:
+            10px 24px;
+
+        font-size: 13px;
+    }
+
+}

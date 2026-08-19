@@ -1,0 +1,1248 @@
+/* =====================================================
+   SMARTBUS - BOOKING HISTORY
+   Clean Premium Sky Blue + Green Theme
+===================================================== */
+
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =====================================================
+   PAGE
+===================================================== */
+
+.booking-history-page {
+
+    min-height: 100vh;
+
+    padding: 55px 6% 80px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eaf8ff 0%,
+            #f8fcff 48%,
+            #eefaf5 100%
+        );
+
+    font-family: "Poppins", sans-serif;
+
+}
+
+
+/* =====================================================
+   PAGE HEADER
+===================================================== */
+
+.history-page-header {
+
+    max-width: 850px;
+
+    margin: 0 auto 42px;
+
+    text-align: center;
+
+}
+
+
+.history-page-tag {
+
+    display: inline-block;
+
+    padding: 7px 17px;
+
+    border-radius: 30px;
+
+    background: #dff4ff;
+
+    color: #0f2742;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+}
+
+
+.history-page-header h1 {
+
+    margin: 17px 0 10px;
+
+    color: #0f2742;
+
+    font-size: 46px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+}
+
+
+.history-page-header h1 span {
+
+    color: #15966b;
+
+    margin-left: 9px;
+
+}
+
+
+.history-page-header p {
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    color: #64748b;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   CONTENT
+===================================================== */
+
+.history-content {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+}
+
+
+/* =====================================================
+   BACK BUTTON
+===================================================== */
+
+.history-back-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 28px;
+
+    padding: 7px 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #15966b;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+}
+
+
+.history-back-btn:hover {
+
+    color: #0f2742;
+
+    transform: translateX(-4px);
+
+}
+
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+.history-section-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.history-title-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #15966b;
+
+    color: white;
+
+    font-size: 21px;
+
+    box-shadow:
+        0 8px 20px rgba(21, 150, 107, 0.18);
+
+}
+
+
+.history-section-title h2 {
+
+    margin: 0 0 3px;
+
+    color: #0f2742;
+
+    font-size: 24px;
+
+    font-weight: 800;
+
+}
+
+
+.history-section-title p {
+
+    margin: 0;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+}
+
+
+/* =====================================================
+   EMPTY / LOADING CARD
+===================================================== */
+
+.history-empty-card {
+
+    min-height: 310px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 45px 25px;
+
+    background: white;
+
+    border: 1px solid #e1edf4;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 40px rgba(15, 39, 66, 0.07);
+
+}
+
+
+.no-history-icon {
+
+    width: 70px;
+
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 17px;
+
+    border-radius: 50%;
+
+    background: #e6f7ff;
+
+    color: #15966b;
+
+    font-size: 27px;
+
+}
+
+
+.history-empty-card h3 {
+
+    margin: 0 0 9px;
+
+    color: #0f2742;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+}
+
+
+.history-empty-card p {
+
+    max-width: 510px;
+
+    margin: 0 auto 23px;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =====================================================
+   START BOOKING
+===================================================== */
+
+.start-booking-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 12px 23px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #15966b;
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+
+}
+
+
+.start-booking-btn:hover {
+
+    background: #0f7f59;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 18px rgba(21, 150, 107, 0.22);
+
+}
+
+
+/* =====================================================
+   BOOKING LIST
+===================================================== */
+
+.booking-history-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+
+}
+
+
+/* =====================================================
+   BOOKING CARD
+===================================================== */
+
+.history-booking-card {
+
+    overflow: hidden;
+
+    background: white;
+
+    border: 1px solid #dfebf2;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(15, 39, 66, 0.07);
+
+    transition: 0.25s ease;
+
+}
+
+
+.history-booking-card:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 16px 38px rgba(15, 39, 66, 0.10);
+
+}
+
+
+/* =====================================================
+   CARD HEADER
+===================================================== */
+
+.history-card-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 20px 22px;
+
+    border-bottom: 1px solid #edf2f5;
+
+}
+
+
+.history-card-bus {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    min-width: 0;
+
+}
+
+
+.history-bus-icon {
+
+    width: 52px;
+
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #e7f8f2;
+
+    color: #15966b;
+
+    font-size: 21px;
+
+}
+
+
+.history-card-bus h3 {
+
+    margin: 0 0 4px;
+
+    color: #0f2742;
+
+    font-size: 18px;
+
+    font-weight: 800;
+
+}
+
+
+.history-card-bus span {
+
+    color: #64748b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+/* =====================================================
+   STATUS
+===================================================== */
+
+.history-status {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 6px;
+
+    padding: 7px 12px;
+
+    border-radius: 30px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+
+}
+
+
+.status-confirmed {
+
+    background: #e8f8f1;
+
+    color: #15966b;
+
+}
+
+
+.status-pending {
+
+    background: #fff7df;
+
+    color: #a56a00;
+
+}
+
+
+.status-cancelled {
+
+    background: #ffe8e8;
+
+    color: #c0392b;
+
+}
+
+
+/* =====================================================
+   ROUTE
+===================================================== */
+
+.history-route {
+
+    display: grid;
+
+    grid-template-columns: 1fr 180px 1fr;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 24px 22px;
+
+}
+
+
+.route-location {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+}
+
+
+.route-icon {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #edf9f5;
+
+    color: #15966b;
+
+    font-size: 14px;
+
+}
+
+
+.route-location small {
+
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #94a3b8;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.6px;
+
+}
+
+
+.route-location strong {
+
+    display: block;
+
+    color: #0f2742;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+}
+
+
+.route-middle {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+}
+
+
+.route-line {
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #c9dce6;
+
+}
+
+
+.route-bus-circle {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #15966b;
+
+    color: white;
+
+    font-size: 13px;
+
+}
+
+
+/* =====================================================
+   BOOKING DETAILS
+===================================================== */
+
+.history-details {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin: 0 22px;
+
+    padding: 17px;
+
+    border: 1px solid #e7eff4;
+
+    border-radius: 14px;
+
+    background: #f7fbfd;
+
+}
+
+
+.history-detail-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 0;
+
+}
+
+
+.detail-icon {
+
+    width: 34px;
+
+    height: 34px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: white;
+
+    color: #15966b;
+
+    font-size: 14px;
+
+}
+
+
+.history-detail-item small {
+
+    display: block;
+
+    margin-bottom: 3px;
+
+    color: #94a3b8;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.history-detail-item strong {
+
+    display: block;
+
+    color: #0f2742;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    word-break: break-word;
+
+}
+
+
+/* =====================================================
+   PAYMENT SECTION
+===================================================== */
+
+.history-payment {
+
+    margin-top: 18px;
+
+    padding: 18px 22px 21px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f0fbf7,
+            #f7fcff
+        );
+
+    border-top: 1px solid #e2eee9;
+
+}
+
+
+/* =====================================================
+   PAYMENT HEADING
+===================================================== */
+
+.payment-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 15px;
+
+    color: #15966b;
+
+}
+
+
+.payment-heading svg {
+
+    font-size: 14px;
+
+}
+
+
+.payment-heading span {
+
+    color: #0f2742;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+
+}
+
+
+/* =====================================================
+   PAYMENT GRID
+===================================================== */
+
+.payment-details-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr
+        1.35fr
+        auto;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+/* =====================================================
+   PAYMENT DETAIL
+===================================================== */
+
+.payment-detail {
+
+    min-width: 0;
+
+}
+
+
+.payment-detail small,
+.history-total small {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #94a3b8;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.payment-detail strong {
+
+    display: block;
+
+    color: #0f2742;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    word-break: break-word;
+
+}
+
+
+.payment-paid {
+
+    color: #15966b !important;
+
+}
+
+
+.payment-other {
+
+    color: #a56a00 !important;
+
+}
+
+
+.transaction-id {
+
+    max-width: 170px;
+
+}
+
+
+/* =====================================================
+   TOTAL
+===================================================== */
+
+.history-total {
+
+    padding-left: 20px;
+
+    border-left: 1px solid #d7e7e2;
+
+    text-align: right;
+
+}
+
+
+.history-total strong {
+
+    display: block;
+
+    color: #15966b;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 950px) {
+
+    .booking-history-page {
+
+        padding: 50px 4% 70px;
+
+    }
+
+
+    .history-page-header h1 {
+
+        font-size: 42px;
+
+    }
+
+
+    .history-route {
+
+        grid-template-columns: 1fr 130px 1fr;
+
+    }
+
+
+    .payment-details-grid {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+
+    .history-total {
+
+        padding-left: 0;
+
+        padding-top: 10px;
+
+        border-left: none;
+
+        border-top: 1px solid #d7e7e2;
+
+        text-align: left;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .booking-history-page {
+
+        padding: 38px 18px 60px;
+
+    }
+
+
+    .history-page-header {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .history-page-tag {
+
+        font-size: 10px;
+
+        letter-spacing: 1.4px;
+
+    }
+
+
+    .history-page-header h1 {
+
+        margin-top: 15px;
+
+        font-size: 34px;
+
+    }
+
+
+    .history-page-header p {
+
+        font-size: 13px;
+
+    }
+
+
+    .history-section-title {
+
+        align-items: flex-start;
+
+    }
+
+
+    .history-title-icon {
+
+        width: 47px;
+
+        height: 47px;
+
+        border-radius: 12px;
+
+        font-size: 18px;
+
+    }
+
+
+    .history-section-title h2 {
+
+        font-size: 19px;
+
+    }
+
+
+    .history-section-title p {
+
+        font-size: 11px;
+
+        line-height: 1.5;
+
+    }
+
+
+    .history-card-header {
+
+        align-items: flex-start;
+
+        flex-wrap: wrap;
+
+        padding: 17px;
+
+    }
+
+
+    .history-card-bus {
+
+        flex: 1;
+
+    }
+
+
+    .history-status {
+
+        margin-left: auto;
+
+    }
+
+
+    .history-route {
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+        padding: 20px 17px;
+
+    }
+
+
+    .route-middle {
+
+        display: none;
+
+    }
+
+
+    .history-details {
+
+        grid-template-columns: 1fr;
+
+        margin: 0 17px;
+
+        gap: 15px;
+
+        padding: 15px;
+
+    }
+
+
+    .history-payment {
+
+        padding: 17px;
+
+    }
+
+
+    .payment-details-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+    }
+
+
+    .history-total {
+
+        padding-top: 14px;
+
+    }
+
+
+    .history-total strong {
+
+        font-size: 20px;
+
+    }
+
+
+    .transaction-id {
+
+        max-width: 100%;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 420px) {
+
+    .booking-history-page {
+
+        padding-left: 13px;
+
+        padding-right: 13px;
+
+    }
+
+
+    .history-page-header h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .history-card-bus h3 {
+
+        font-size: 16px;
+
+    }
+
+
+    .history-status {
+
+        width: 100%;
+
+        margin-top: 5px;
+
+    }
+
+
+    .history-card-header {
+
+        gap: 10px;
+
+    }
+
+
+    .history-bus-icon {
+
+        width: 47px;
+
+        height: 47px;
+
+    }
+
+
+    .route-location strong {
+
+        font-size: 15px;
+
+    }
+
+}
